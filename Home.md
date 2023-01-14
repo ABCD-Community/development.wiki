@@ -2,7 +2,7 @@ Welcome to the development wiki!
 
 # Documentation
 
-This documentation is an extended version of book "***The abc of ABCD: the Reference Manual - Version 2.0f***" by {{ site.author[page.lang] }}. It contains the CISIS manuals, SECS Web and other loose topics that have been grouped together on this site.
+This documentation is an extended version of book "***The abc of ABCD: the Reference Manual - Version 2.0f***" by Egbert de Smet. It contains the CISIS manuals, SECS Web and other loose topics that have been grouped together on this site.
 
 
 ## Abstract
